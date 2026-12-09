@@ -1,0 +1,21 @@
+[project]
+name = "avito-bootcamp-winter2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.16.0",
+    "catboost>=1.2.10",
+    "datasets>=5.2.0",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "sentencepiece>=0.2.3",
+    "torch>=2.15.0",
+    "transformers>=5.27.0",
+]
