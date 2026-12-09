@@ -1,6 +1,6 @@
 data/
-notebooks/
 .idea/
 .venv/
 __pycache__/
+submissions/
 logs/
